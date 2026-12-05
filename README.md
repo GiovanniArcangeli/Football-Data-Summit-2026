@@ -2,7 +2,7 @@
 
 Presentation for Football Data Summit 2026: a computer vision and machine learning framework for reconstructing football match dynamics from single-camera video, combining player tracking, team classification, ball trajectory estimation, pitch calibration, and probabilistic tactical analysis.
 
-This repository contains the presentation of my project, **“From Optimal Trajectory Assignment to Probabilistic Modeling of Game Dynamics: A Framework for Tactical and Behavioral Analysis of Football Matches”**, presented at the [Football Data Summit 2026](https2F52Fcdn.jpg) in Turin, Italy.
+This repository contains the presentation of my project, **“From Optimal Trajectory Assignment to Probabilistic Modeling of Game Dynamics: A Framework for Tactical and Behavioral Analysis of Football Matches”**, presented at the [Football Data Summit 2026](https2F%2Fcdn.jpg) in Turin, Italy.
 
 The work introduces an end-to-end pipeline to transform raw football footage into structured tactical data:
 
